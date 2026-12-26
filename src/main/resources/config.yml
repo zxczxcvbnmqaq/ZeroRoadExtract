@@ -1,0 +1,400 @@
+# ZeroRoadExtract v2.0 自动生成的真实改装房车营地与 200x200 扩展副本配置
+world: zeroroad
+raid:
+  duration-seconds: 600
+  fog-start-remaining-seconds: 150
+  extract-seconds-base: 8
+  extract-seconds-powered: 4
+  downed-seconds: 25
+  revive-seconds: 3
+  safe-box-slots: 1
+camp:
+  x: 32.5
+  y: 65.0
+  z: 37.5
+  yaw: 180.0
+  pitch: 0.0
+sell-chest:
+  x: 29
+  y: 67
+  z: 28
+shop-chest:
+  x: 31
+  y: 67
+  z: 28
+market-chest:
+  x: 33
+  y: 67
+  z: 28
+npc:
+  x: 35.5
+  y: 65.0
+  z: 39.5
+signs:
+  start:
+    x: 26
+    y: 67
+    z: 34
+  sell:
+    x: 27
+    y: 67
+    z: 34
+  shop:
+    x: 28
+    y: 67
+    z: 34
+  market:
+    x: 29
+    y: 67
+    z: 34
+  radio:
+    x: 35
+    y: 67
+    z: 34
+  stats:
+    x: 36
+    y: 67
+    z: 34
+signal-tower:
+  x: 256
+  y: 68
+  z: 259
+  lamp-x: 256
+  lamp-y: 81
+  lamp-z: 256
+camp-lamps:
+  l0:
+    x: 23
+    y: 69
+    z: 38
+  l1:
+    x: 39
+    y: 69
+    z: 38
+  l2:
+    x: 23
+    y: 69
+    z: 24
+  l3:
+    x: 39
+    y: 69
+    z: 24
+highway-lamps:
+  h0:
+    x: 181
+    y: 70
+    z: 247
+  h1:
+    x: 181
+    y: 70
+    z: 265
+  h2:
+    x: 201
+    y: 70
+    z: 247
+  h3:
+    x: 201
+    y: 70
+    z: 265
+  h4:
+    x: 221
+    y: 70
+    z: 247
+  h5:
+    x: 221
+    y: 70
+    z: 265
+  h6:
+    x: 241
+    y: 70
+    z: 247
+  h7:
+    x: 241
+    y: 70
+    z: 265
+  h8:
+    x: 261
+    y: 70
+    z: 247
+  h9:
+    x: 261
+    y: 70
+    z: 265
+  h10:
+    x: 281
+    y: 70
+    z: 247
+  h11:
+    x: 281
+    y: 70
+    z: 265
+  h12:
+    x: 301
+    y: 70
+    z: 247
+  h13:
+    x: 301
+    y: 70
+    z: 265
+  h14:
+    x: 321
+    y: 70
+    z: 247
+  h15:
+    x: 321
+    y: 70
+    z: 265
+spawns:
+  s0:
+    x: 177.5
+    y: 65.0
+    z: 296.5
+  s1:
+    x: 180.5
+    y: 65.0
+    z: 299.5
+  s2:
+    x: 183.5
+    y: 65.0
+    z: 296.5
+  s3:
+    x: 186.5
+    y: 65.0
+    z: 299.5
+extracts:
+  e0:
+    name: "西侧接应房车撤离点"
+    x: 176
+    y: 65
+    z: 256
+    radius: 5.0
+  e1:
+    name: "东侧断桥信标撤离点"
+    x: 336
+    y: 65
+    z: 256
+    radius: 5.0
+  e2:
+    name: "北侧停机坪撤离点"
+    x: 256
+    y: 65
+    z: 176
+    radius: 5.0
+chests:
+  c0:
+    x: 196
+    y: 65
+    z: 219
+    tier: LOW
+    label: "加油站收银台"
+  c1:
+    x: 201
+    y: 65
+    z: 219
+    tier: LOW
+    label: "加油站后仓"
+  c2:
+    x: 211
+    y: 65
+    z: 228
+    tier: LOW
+    label: "加油岛工具箱"
+  c3:
+    x: 197
+    y: 65
+    z: 253
+    tier: LOW
+    label: "红轿车后备箱"
+  c4:
+    x: 220
+    y: 65
+    z: 259
+    tier: LOW
+    label: "黄货车尾箱"
+  c5:
+    x: 288
+    y: 65
+    z: 253
+    tier: LOW
+    label: "蓝厢货车补给"
+  c6:
+    x: 313
+    y: 65
+    z: 259
+    tier: LOW
+    label: "白轿车后备箱"
+  c7:
+    x: 309
+    y: 65
+    z: 217
+    tier: LOW
+    label: "路边木屋旧箱"
+  c8:
+    x: 315
+    y: 65
+    z: 217
+    tier: LOW
+    label: "木屋阁楼杂物"
+  c9:
+    x: 300
+    y: 65
+    z: 223
+    tier: LOW
+    label: "荒野帐篷背包"
+  c10:
+    x: 221
+    y: 65
+    z: 196
+    tier: MID
+    label: "超市冷链库"
+  c11:
+    x: 232
+    y: 65
+    z: 196
+    tier: MID
+    label: "超市经理室"
+  c12:
+    x: 243
+    y: 65
+    z: 196
+    tier: MID
+    label: "超市储备柜"
+  c13:
+    x: 277
+    y: 65
+    z: 197
+    tier: MID
+    label: "诊所急救药柜"
+  c14:
+    x: 291
+    y: 65
+    z: 197
+    tier: MID
+    label: "诊所手术室补给"
+  c15:
+    x: 221
+    y: 65
+    z: 310
+    tier: MID
+    label: "车库底层零件柜"
+  c16:
+    x: 230
+    y: 69
+    z: 310
+    tier: MID
+    label: "车库二楼军用箱"
+  c17:
+    x: 239
+    y: 69
+    z: 310
+    tier: MID
+    label: "二楼维修台工具箱"
+  c18:
+    x: 287
+    y: 65
+    z: 307
+    tier: MID
+    label: "检查站军械库"
+  c19:
+    x: 293
+    y: 65
+    z: 307
+    tier: HIGH
+    label: "碉堡指挥官密箱"
+  c20:
+    x: 247
+    y: 67
+    z: 247
+    tier: HIGH
+    label: "核心金库·西北"
+  c21:
+    x: 265
+    y: 67
+    z: 247
+    tier: HIGH
+    label: "核心金库·东北"
+  c22:
+    x: 247
+    y: 67
+    z: 265
+    tier: HIGH
+    label: "核心金库·西南"
+  c23:
+    x: 265
+    y: 67
+    z: 265
+    tier: HIGH
+    label: "核心金库·东南"
+  c24:
+    x: 256
+    y: 67
+    z: 246
+    tier: HIGH
+    label: "断桥主控密箱"
+  c25:
+    x: 256
+    y: 67
+    z: 266
+    tier: HIGH
+    label: "信号塔机房金箱"
+guardians:
+  g0:
+    name: "加油站游荡者"
+    tier: LOW
+    x: 206
+    y: 65
+    z: 229
+  g1:
+    name: "公路潜伏者"
+    tier: LOW
+    x: 214
+    y: 65
+    z: 260
+  g2:
+    name: "木屋巡逻兵"
+    tier: LOW
+    x: 310
+    y: 65
+    z: 229
+  g3:
+    name: "超市重装守卫"
+    tier: MID
+    x: 232
+    y: 65
+    z: 204
+  g4:
+    name: "诊所感染守卫"
+    tier: MID
+    x: 284
+    y: 65
+    z: 204
+  g5:
+    name: "车库扳手屠夫"
+    tier: MID
+    x: 230
+    y: 65
+    z: 302
+  g6:
+    name: "碉堡哨兵队长"
+    tier: MID
+    x: 320
+    y: 65
+    z: 278
+  g7:
+    name: "断桥精英·东"
+    tier: HIGH
+    x: 264
+    y: 67
+    z: 256
+  g8:
+    name: "断桥精英·西"
+    tier: HIGH
+    x: 248
+    y: 67
+    z: 256
+  g9:
+    name: "信号塔终极守卫"
+    tier: HIGH
+    x: 256
+    y: 67
+    z: 248

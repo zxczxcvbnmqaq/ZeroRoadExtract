@@ -1,0 +1,32 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.zeroroad</groupId>
+    <artifactId>ZeroRoadExtract</artifactId>
+    <version>2.1.0</version>
+    <packaging>jar</packaging>
+
+    <name>ZeroRoadExtract</name>
+    <description>零号公路：迷雾撤离 - LegacyNukkit (MCPE 0.14.3 / Java Bridge) PvP 搜打撤副本插件</description>
+
+    <properties>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <maven.compiler.release>17</maven.compiler.release>
+    </properties>
+
+    <!--
+      编译说明：请将你的 LegacyNukkit 核心 JAR 放到 libs/LegacyNukkit.jar，
+      或直接使用根目录下的 build.sh / build.bat 传入核心 JAR 路径进行编译。
+    -->
+    <dependencies>
+        <dependency>
+            <groupId>cn.nukkit</groupId>
+            <artifactId>legacynukkit-api</artifactId>
+            <version>1.0.0</version>
+            <scope>system</scope>
+            <systemPath>${project.basedir}/libs/LegacyNukkit.jar</systemPath>
+        </dependency>
+    </dependencies>
+</project>

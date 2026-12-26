@@ -1,0 +1,10 @@
+name: ZeroRoadExtract
+main: com.zeroroad.extract.ZeroRoadExtractPlugin
+version: "2.1.0"
+api: ["1.0.0"]
+author: ZeroRoadTeam
+description: "零号公路：迷雾撤离 v2.0 - 真实房车安全屋、200x200大地图、三分类箱子商店、多品质随机战利品、开箱读条与不重复剧情"
+commands:
+  zr:
+    description: "零号公路备用命令（全程可0命令通过快捷栏与房车箱子游玩）"
+    usage: "/zr <camp|start|sell|shop|market|radio|stats>"
